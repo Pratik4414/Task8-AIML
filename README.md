@@ -23,3 +23,10 @@ UCI Bank Marketing Dataset
 - Python
 - Scikit-learn
 - Matplotlib
+
+## Recorded Notebook Results
+- `DecisionTreeClassifier(max_depth=5, random_state=42)`
+- Train Accuracy: `0.9007`
+- Test Accuracy: `0.8935`
+
+*(Values taken directly from executed outputs in `Task8_DecisionTree.ipynb`; note: one-hot encoding is generally preferred over label encoding for nominal features. Guided learning assignment — Elevate Labs AI & ML Internship.)*
